@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<title>Robotics Engineering - Eric Chow</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Eric Chow, robotics engineer in Hong Kong. Mechanical design, electronics and robot software for machines that have to work on site.">
+<meta name="author" content="Eric Chow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Eric Chow">
+<meta property="og:title" content="Robotics Engineering">
+<meta property="og:url" content="https://hychowah.github.io/project/">
+<meta property="og:description" content="Eric Chow, robotics engineer in Hong Kong. Mechanical design, electronics and robot software for machines that have to work on site.">
+<link rel="canonical" href="https://hychowah.github.io/project/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Eric Chow","url":"https://hychowah.github.io/project/"}</script>
+<script>document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/, "js");try{var t=localStorage.getItem("portfolio-theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" type="image/svg+xml" href="/project/assets/images/favicon.svg">
+<link rel="preload" href="/project/assets/fonts/archivo-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/project/assets/fonts/instrument-sans-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/project/assets/css/custom.css?v=3">
+<style>
+@font-face{font-family:HeroArchivo;src:url(data:font/woff2;base64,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) format("woff2");font-stretch:68%;font-weight:800}
+.portfolio-hero__title{font-family:HeroArchivo,var(--display)}
+</style>
+
+<script src="/project/assets/js/project-focus.js?v=4" defer></script>
+<script src="/project/assets/js/site.js?v=3" defer></script>
+
+</head>
+<body class="layout-home portfolio-home">
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="/project/" aria-label="Eric Chow, home">
+      <span class="brand__mark" aria-hidden="true">EC</span>
+      <span><span class="brand__name">Eric Chow</span><span class="brand__sub">Robotics systems · Mechanical · Embedded</span></span>
+    </a>
+    <nav class="site-nav" aria-label="Main"><a href="/project/projects/">Projects</a><a href="/project/about/">About</a></nav>
+    <button type="button" class="theme-toggle" data-theme-toggle aria-label="Switch to dark mode">
+      <svg class="theme-toggle__moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+      <svg class="theme-toggle__sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main-content">
+
+<section class="portfolio-hero">
+  <div class="wrap">
+    <p class="eyebrow eyebrow--accent">Eric Chow · Robotics engineer, Hong Kong</p>
+    <h1 class="portfolio-hero__title">From mechanisms<br />to working robots<span class="stop">.</span></h1>
+    <div class="portfolio-hero__grid">
+      <div class="portfolio-hero__copy">
+        <p class="portfolio-hero__intro">I'm a robotics engineer working across mechanical design, electronics and control software, from first prototype to field deployment. Most recently, I led the development of a suspended robot that paints industrial storage tanks.</p>
+        <div class="portfolio-actions">
+          <a class="portfolio-button" href="/project/projects/">Explore projects <span aria-hidden="true">↗</span></a>
+          <a class="portfolio-text-link" href="/project/about/">About my experience <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <figure class="portfolio-hero__media plate">
+        <div class="plate__frame">
+          <a href="/project/projects/02-painting-robot/" data-src="/project/assets/images/projects/painting-robot/site-operation.webp" data-video="/project/assets/images/projects/painting-robot/site-operation.mp4" aria-label="Explore the suspended painting robot project"><img src="/project/assets/images/projects/painting-robot/site-operation-preview.webp" alt="Suspended painting robot at an industrial tank" fetchpriority="high" /></a>
+          <span class="crop crop--tl"></span><span class="crop crop--tr"></span><span class="crop crop--bl"></span><span class="crop crop--br"></span>
+        </div>
+        <figcaption class="plate__cap"><span class="fig">Fig. 1</span><strong>Suspended painting robot</strong><span>Source: C3 Construction Robotics</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <section class="portfolio-section portfolio-section--first">
+    <div class="portfolio-section-heading">
+      <div><p class="eyebrow">Hardware · Control · Software</p><h2>What I can do</h2></div>
+    </div>
+    <ul class="capability-grid">
+  <li><svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="12.5" stroke-width="5" stroke-dasharray="4.9 4.9" /><circle cx="17" cy="17" r="9.5" /><circle cx="17" cy="17" r="3.5" /></svg><h3>Mechanical design</h3>
+    <p>Mechanisms and structures that hold up outside the lab, with each part made the way that suits it.</p>
+    <p class="capability-grid__proof"><span>Shown in</span><a href="/project/projects/02-painting-robot/" data-project-link="">Painting robot</a> · <a href="/project/projects/04-msc-mobile-robot/" data-project-link="">Mobile robot</a> · <a href="/project/projects/06-fyp-electric-vehicle/" data-project-link="">EV prototype</a></p>
+  </li>
+  <li><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="8" y="8" width="18" height="18" /><path d="M13 3v5M21 3v5M13 26v5M21 26v5M3 13h5M3 21h5M26 13h5M26 21h5" /><path d="M13 17h4v4" /><circle cx="21" cy="13" r="1.2" /></svg><h3>Electronics &amp; firmware</h3>
+    <p>The boards that power and control a robot, and the firmware running on them.</p>
+    <p class="capability-grid__proof"><span>Shown in</span><a href="/project/projects/02-painting-robot/" data-project-link="">Painting robot</a> · <a href="/project/projects/04-msc-mobile-robot/" data-project-link="">Mobile robot</a></p>
+  </li>
+  <li><svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="8" cy="10" r="3.5" /><circle cx="26" cy="9" r="3.5" /><circle cx="17" cy="25" r="3.5" /><path d="M11.4 11.2l11.2-1.6M9.6 13.2l5.6 8.8M24.4 12.2l-5.8 10.6" /></svg><h3>Robot software</h3>
+    <p>Control software that gets motors, sensors and cameras working together reliably.</p>
+    <p class="capability-grid__proof"><span>Shown in</span><a href="/project/projects/02-painting-robot/" data-project-link="">Painting robot</a> · <a href="/project/projects/03-cable-robot/" data-project-link="">Cable robot</a> · <a href="/project/projects/07-diy-dexterous-hand/" data-project-link="">Dexterous hand</a></p>
+  </li>
+  <li><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="9" y="3" width="16" height="28" /><rect x="12" y="7" width="10" height="9" /><circle cx="17" cy="23" r="3" /><path d="M12 28h10" /></svg><h3>Operator tools</h3>
+    <p>Apps that let a site crew, not just engineers, run the robot.</p>
+    <p class="capability-grid__proof"><span>Shown in</span><a href="/project/projects/02-painting-robot/" data-project-link="">Painting robot</a></p>
+  </li>
+</ul>
+
+    <p class="portfolio-current">Now a <strong>Technical Engineer at Mega Precision Technology (Dongguan) Limited</strong>, working out where robotics can fit into manufacturing by researching the technology, developing concepts and testing prototypes. Before that, I was lead engineer on the tank-painting robot at C3 Construction Robotics.</p>
+  </section>
+
+  <section class="portfolio-section" id="selected-projects">
+    <div class="portfolio-section-heading">
+      <div><p class="eyebrow">Work, study and personal builds</p><h2>Projects</h2></div>
+      <a href="/project/projects/">7 projects <span aria-hidden="true">↗</span></a>
+    </div>
+    
+
+<nav class="portfolio-focus" data-project-focus="" data-supported-fields="mechanical software electronics" aria-label="Project field" hidden="">
+  <span class="portfolio-focus__label">Explore by field</span>
+  <div class="portfolio-focus__options">
+    <button type="button" data-field="all" aria-pressed="true">All fields</button>
+    
+      <button type="button" data-field="mechanical" aria-pressed="false">Mechanical</button>
+    
+      <button type="button" data-field="software" aria-pressed="false">Software</button>
+    
+      <button type="button" data-field="electronics" aria-pressed="false">Electronics</button>
+    
+  </div>
+  <span class="portfolio-focus__count" data-project-count="" aria-live="polite"></span>
+</nav>
+
+<div class="project-grid">
+
+  <article class="project-card" data-project-fields="mechanical software">
+    <a class="project-card__link" data-project-link="" href="/project/projects/07-diy-dexterous-hand/" aria-labelledby="project-title-1" aria-describedby="project-period-1">
+      
+      <div class="project-card__image">
+        <img src="/project/assets/images/projects/dexterous-hand/cad.webp" alt="" loading="lazy" decoding="async" style="--pos: 84% 45%" />
+      </div>
+      
+      <div class="project-card__body">
+        <p id="project-period-1" class="project-card__period">2026 – Present <span class="project-card__status">Work in progress</span></p>
+        <h2 class="project-card__title"><span id="project-title-1">DIY Dexterous Hand</span></h2>
+        <div class="project-card__description">
+          <div data-focus-summary="all"><p>A dexterous hand I’m designing in Onshape, with a 3D-printed finger prototype and a Python control bench for the Unitree J288 servos I plan to use.</p>
+</div>
+          
+            <p data-focus-summary="mechanical" hidden="">Hand and finger design in Onshape and an early 3D-printed finger prototype, planned around Unitree J288 servos. Integration is still in progress.</p>
+          
+            <p data-focus-summary="software" hidden="">A Python/Textual control bench for the J288 servos, with motor commands, live feedback, motion checks and a shared serial connection.</p>
+          
+            
+          
+        </div>
+        <div class="project-card__fields" aria-label="Engineering fields"><span class="is-on" data-f="mechanical">Mechanical</span><span class="is-on" data-f="software">Software</span><span data-f="electronics" aria-hidden="true">Electronics</span></div>
+      </div>
+      <span class="project-card__more" aria-hidden="true"><span>Explore project</span><span>↗</span></span>
+    </a>
+  </article>
+
+  <article class="project-card" data-project-fields="software">
+    <a class="project-card__link" data-project-link="" href="/project/projects/01-relay/" aria-labelledby="project-title-2" aria-describedby="project-period-2">
+      
+      <div class="project-card__image">
+        <img src="/project/assets/images/projects/relay/split-view.webp" alt="" loading="lazy" decoding="async" style="--pos: 50% 30%" />
+      </div>
+      
+      <div class="project-card__body">
+        <p id="project-period-2" class="project-card__period">2026 – Present <span class="project-card__status">Prototype in daily use</span></p>
+        <h2 class="project-card__title"><span id="project-title-2">Relay — Personal AI Agent Workspace</span></h2>
+        <div class="project-card__description">
+          <div data-focus-summary="all"><p>A personal AI agent workspace that connects my own apps through one conversation. Any app can give the agent an interface through a small HTTP protocol.</p>
+</div>
+          
+            
+          
+            <p data-focus-summary="software" hidden="">A Node/TypeScript agent service and Flutter client, with an HTTP protocol through which any app gives the agent its own operations and screens.</p>
+          
+            
+          
+        </div>
+        <div class="project-card__fields" aria-label="Engineering fields"><span data-f="mechanical" aria-hidden="true">Mechanical</span><span class="is-on" data-f="software">Software</span><span data-f="electronics" aria-hidden="true">Electronics</span></div>
+      </div>
+      <span class="project-card__more" aria-hidden="true"><span>Explore project</span><span>↗</span></span>
+    </a>
+  </article>
+
+  <article class="project-card" data-project-fields="mechanical software electronics">
+    <a class="project-card__link" data-project-link="" href="/project/projects/02-painting-robot/" aria-labelledby="project-title-3" aria-describedby="project-period-3">
+      
+      <div class="project-card__image" data-video="/project/assets/images/projects/painting-robot/site-operation.mp4" data-src="/project/assets/images/projects/painting-robot/site-operation.webp">
+        <img src="/project/assets/images/projects/painting-robot/site-operation-preview.webp" alt="" loading="lazy" decoding="async" style="--pos: 50% 50%" />
+      </div>
+      
+      <div class="project-card__body">
+        <p id="project-period-3" class="project-card__period">2024 – 2026</p>
+        <h2 class="project-card__title"><span id="project-title-3">Suspended Painting Robot</span></h2>
+        <div class="project-card__description">
+          <div data-focus-summary="all"><p>A robot that hangs from the rim of an industrial tank and paints its curved wall. I was the lead engineer, covering mechanics, electronics, robot software and the operator app, from first prototype to site deployment.</p>
+</div>
+          
+            <p data-focus-summary="mechanical" hidden="">Suspended frame, propeller-assisted platform, spray and roller end effectors and sealed enclosures, built from CNC, sheet-metal and 3D-printed parts and refined on site.</p>
+          
+            <p data-focus-summary="software" hidden="">ROS2 software in Python and C++, a handheld Qt/QML operator app with live video and editable workflows, and LiDAR/IMU wall sensing.</p>
+          
+            <p data-focus-summary="electronics" hidden="">Custom boards for power, sensing and motor control, Teensy firmware, and a checked serial link between the robot and its control software.</p>
+          
+        </div>
+        <div class="project-card__fields" aria-label="Engineering fields"><span class="is-on" data-f="mechanical">Mechanical</span><span class="is-on" data-f="software">Software</span><span class="is-on" data-f="electronics">Electronics</span></div>
+      </div>
+      <span class="project-card__more" aria-hidden="true"><span>Explore project</span><span>↗</span></span>
+    </a>
+  </article>
+
+  <article class="project-card" data-project-fields="mechanical software">
+    <a class="project-card__link" data-project-link="" href="/project/projects/03-cable-robot/" aria-labelledby="project-title-4" aria-describedby="project-period-4">
+      
+      <div class="project-card__image">
+        <img src="/project/assets/images/projects/cable-robot/field-operation.webp" alt="" loading="lazy" decoding="async" style="--pos: 50% 45%" />
+      </div>
+      
+      <div class="project-card__body">
+        <p id="project-period-4" class="project-card__period">2022 – 2024</p>
+        <h2 class="project-card__title"><span id="project-title-4">Cable-Suspended Robot for Deep-Foundation Cleaning &amp; Inspection</span></h2>
+        <div class="project-card__description">
+          <div data-focus-summary="all"><p>A cable-suspended platform for cleaning and inspecting deep foundations, built at CUHK. I wrote the winch and hose control and tested it on construction sites. Co-inventor, US Patent 12,398,527 B2.</p>
+</div>
+          
+            <p data-focus-summary="mechanical" hidden="">A cable-lowered inspection platform and a cable-steered flexible cleaning hose, whose bending had to be accounted for, tested on construction sites.</p>
+          
+            <p data-focus-summary="software" hidden="">Python/ROS1 control for synchronised winches and a cable-actuated cleaning hose, debugged on construction sites.</p>
+          
+            
+          
+        </div>
+        <div class="project-card__fields" aria-label="Engineering fields"><span class="is-on" data-f="mechanical">Mechanical</span><span class="is-on" data-f="software">Software</span><span data-f="electronics" aria-hidden="true">Electronics</span></div>
+      </div>
+      <span class="project-card__more" aria-hidden="true"><span>Explore project</span><span>↗</span></span>
+    </a>
+  </article>
+
+  <article class="project-card" data-project-fields="mechanical software electronics">
+    <a class="project-card__link" data-project-link="" href="/project/projects/04-msc-mobile-robot/" aria-labelledby="project-title-5" aria-describedby="project-period-5">
+      
+      <div class="project-card__image">
+        <img src="/project/assets/images/projects/mobile-robot/prototype.webp" alt="" loading="lazy" decoding="async" style="--pos: 50% 55%" />
+      </div>
+      
+      <div class="project-card__body">
+        <p id="project-period-5" class="project-card__period">2021 – 2022</p>
+        <h2 class="project-card__title"><span id="project-title-5">Expandable-Wheelbase Mobile Robot</span></h2>
+        <div class="project-card__description">
+          <div data-focus-summary="all"><p>MSc project: a four-wheel robot with independent steering and a wheelbase that extends and tilts the platform. Built in under three months from home, without lab access.</p>
+</div>
+          
+            <p data-focus-summary="mechanical" hidden="">Four independently steered wheels and an angled extension mechanism that widens the wheelbase and tilts the platform, with kinematics worked out in MATLAB.</p>
+          
+            <p data-focus-summary="software" hidden="">ESP32 firmware on FreeRTOS, scheduling the tasks that keep four steered wheels in agreement.</p>
+          
+            <p data-focus-summary="electronics" hidden="">Controller and wiring built around an ESP32 and fitted into the assembled prototype.</p>
+          
+        </div>
+        <div class="project-card__fields" aria-label="Engineering fields"><span class="is-on" data-f="mechanical">Mechanical</span><span class="is-on" data-f="software">Software</span><span class="is-on" data-f="electronics">Electronics</span></div>
+      </div>
+      <span class="project-card__more" aria-hidden="true"><span>Explore project</span><span>↗</span></span>
+    </a>
+  </article>
+
+  <article class="project-card" data-project-fields="mechanical electronics">
+    <a class="project-card__link" data-project-link="" href="/project/projects/05-3d-printer/" aria-labelledby="project-title-6" aria-describedby="project-period-6">
+      
+      <div class="project-card__image">
+        <img src="/project/assets/images/projects/3d-printer/assembly.webp" alt="" loading="lazy" decoding="async" style="--pos: 50% 50%" />
+      </div>
+      
+      <div class="project-card__body">
+        <p id="project-period-6" class="project-card__period">2021</p>
+        <h2 class="project-card__title"><span id="project-title-6">Custom-Designed FDM 3D Printer</span></h2>
+        <div class="project-card__description">
+          <div data-focus-summary="all"><p>An FDM 3D printer I designed and built from scratch: CAD, frame, electronics and firmware. The project that got me building whole machines rather than handing off drawings.</p>
+</div>
+          
+            <p data-focus-summary="mechanical" hidden="">Designed in Fusion 360 and built from sourced parts, with plenty of hands-on work on the frame, tolerances, assembly and mechanical faults.</p>
+          
+            
+          
+            <p data-focus-summary="electronics" hidden="">Sourced the electrical parts, wired the machine and configured the firmware until it printed.</p>
+          
+        </div>
+        <div class="project-card__fields" aria-label="Engineering fields"><span class="is-on" data-f="mechanical">Mechanical</span><span data-f="software" aria-hidden="true">Software</span><span class="is-on" data-f="electronics">Electronics</span></div>
+      </div>
+      <span class="project-card__more" aria-hidden="true"><span>Explore project</span><span>↗</span></span>
+    </a>
+  </article>
+
+  <article class="project-card" data-project-fields="mechanical">
+    <a class="project-card__link" data-project-link="" href="/project/projects/06-fyp-electric-vehicle/" aria-labelledby="project-title-7" aria-describedby="project-period-7">
+      
+      <div class="project-card__image">
+        <img src="/project/assets/images/projects/electric-vehicle/prototype.jpg" alt="" loading="lazy" decoding="async" style="--pos: 50% 55%" />
+      </div>
+      
+      <div class="project-card__body">
+        <p id="project-period-7" class="project-card__period">2018</p>
+        <h2 class="project-card__title"><span id="project-title-7">Electric Vehicle Prototype</span></h2>
+        <div class="project-card__description">
+          <div data-focus-summary="all"><p>Undergraduate team EV built to test better cornering with two independently driven rear wheels. I was responsible for the mechanical redesign of the second prototype.</p>
+</div>
+          
+            <p data-focus-summary="mechanical" hidden="">Mechanical redesign of a team EV: a stiffer chassis, reworked steering geometry, suspension and brake packaging, and the overall vehicle layout.</p>
+          
+            
+          
+            
+          
+        </div>
+        <div class="project-card__fields" aria-label="Engineering fields"><span class="is-on" data-f="mechanical">Mechanical</span><span data-f="software" aria-hidden="true">Software</span><span data-f="electronics" aria-hidden="true">Electronics</span></div>
+      </div>
+      <span class="project-card__more" aria-hidden="true"><span>Explore project</span><span>↗</span></span>
+    </a>
+  </article>
+
+</div>
+
+    
+<section class="side-projects" data-side-projects="" aria-labelledby="side-projects-title">
+  <p class="eyebrow side-projects__heading" id="side-projects-title">Side projects &amp; tools</p>
+  <div class="side-project-list">
+  
+    <article class="side-project" data-side-project-fields="mechanical software">
+      <div class="side-project__image"><img src="/project/assets/images/projects/gear-workbench/planetary-set.webp" alt="Planetary gear set with a sun gear, three planets and an internal ring, generated in Onshape" loading="lazy" decoding="async" /></div>
+      <div class="side-project__body">
+        <h3 class="side-project__title">Gear Workbench for Onshape</h3>
+        <p class="side-project__summary">An Onshape FeatureScript that generates spur, helical, bevel, worm and planetary gear sets. I ported it from FreeCAD Gear and added generated worm-wheel surfaces and cutter-generated tooth roots.</p>
+        <p class="side-project__links"><a href="https://github.com/hychowah/onshape-gear-fs">Source on GitHub <span aria-hidden="true">↗</span></a><a href="https://cad.onshape.com/documents/644ba72cd2501a83ffab6d89/w/da10df4ce746b7236aa988ea/e/0850f7770c5975ccd3426000">Onshape document <span aria-hidden="true">↗</span></a></p>
+      </div>
+    </article>
+  
+  </div>
+</section>
+
+
+  </section>
+
+  <section class="portfolio-contact">
+    <div><h2>Get in touch</h2><p>Happy to talk about robotics roles, any project here, or something you're building.</p></div>
+    <div class="portfolio-contact__side">
+      <span class="portfolio-contact__address">hychowah@gmail.com</span>
+      <div class="portfolio-contact__buttons">
+        <a class="portfolio-button" href="mailto:hychowah@gmail.com">Email <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </section>
+</div>
+
+
+</main>
+<footer class="site-footer">
+  <div class="wrap site-footer__inner">
+    <span>© 2026 Eric Chow · Hong Kong</span>
+    <nav aria-label="Footer">
+      <a href="/project/">Home</a>
+      <a href="/project/projects/">Projects</a>
+      <a href="/project/about/">About</a>
+    </nav>
+  </div>
+</footer>
+<!-- Cloudflare Web Analytics -->
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "16fec3faef0f43e0a1f03424395c6c26"}'></script>
+<!-- End Cloudflare Web Analytics -->
+
+<div class="lightbox" data-lightbox-root role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+  <button type="button" class="lightbox__close" data-lightbox-close aria-label="Close image">Close ✕</button>
+  <div class="lightbox__stage"><img alt=""></div>
+  <div class="lightbox__cap"><span data-lightbox-caption></span><span class="lightbox__nav" data-lightbox-nav><button type="button" data-lightbox-prev aria-label="Previous image">← Prev</button><button type="button" data-lightbox-next aria-label="Next image">Next →</button></span></div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<title>DIY Dexterous Hand - Eric Chow</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="A dexterous hand I&#39;m designing in Onshape, with a 3D-printed finger prototype and a Python control bench for the Unitree J288 servos I plan to use.">
+<meta name="author" content="Eric Chow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Eric Chow">
+<meta property="og:title" content="DIY Dexterous Hand">
+<meta property="og:url" content="https://hychowah.github.io/project/projects/07-diy-dexterous-hand/">
+<meta property="og:description" content="A dexterous hand I&#39;m designing in Onshape, with a 3D-printed finger prototype and a Python control bench for the Unitree J288 servos I plan to use.">
+<meta property="og:image" content="https://hychowah.github.io/project/assets/images/projects/dexterous-hand/cad.webp">
+<link rel="canonical" href="https://hychowah.github.io/project/projects/07-diy-dexterous-hand/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Eric Chow","url":"https://hychowah.github.io/project/"}</script>
+<script>document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/, "js");try{var t=localStorage.getItem("portfolio-theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" type="image/svg+xml" href="/project/assets/images/favicon.svg">
+<link rel="preload" href="/project/assets/fonts/archivo-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/project/assets/fonts/instrument-sans-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/project/assets/css/custom.css?v=3">
+
+<script src="/project/assets/js/project-focus.js?v=4" defer></script>
+<script src="/project/assets/js/site.js?v=3" defer></script>
+
+</head>
+<body class="layout-project">
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="/project/" aria-label="Eric Chow, home">
+      <span class="brand__mark" aria-hidden="true">EC</span>
+      <span><span class="brand__name">Eric Chow</span><span class="brand__sub">Robotics systems · Mechanical · Embedded</span></span>
+    </a>
+    <nav class="site-nav" aria-label="Main"><a href="/project/projects/" aria-current="page">Projects</a><a href="/project/about/">About</a></nav>
+    <button type="button" class="theme-toggle" data-theme-toggle aria-label="Switch to dark mode">
+      <svg class="theme-toggle__moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+      <svg class="theme-toggle__sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main-content">
+<article class="project-page">
+  <header class="project-head wrap">
+    <a class="project-back" data-focus-link href="/project/projects/">← All projects</a>
+    <p class="project-head__meta"><span>2026 – Present</span><span class="project-card__status">Work in progress</span></p>
+    <h1 class="project-head__title">DIY Dexterous Hand</h1>
+    <div class="portfolio-lead"><p>A dexterous hand I’m designing in Onshape, with a 3D-printed finger prototype and a Python control bench for the Unitree J288 servos I plan to use.</p>
+</div>
+  </header>
+  
+  <div class="project-hero wrap"><figure class="robot-viewer" data-robot-viewer
+        data-urdf="/project/assets/models/dexterous-hand/asm_main.urdf"
+        data-meshes="/project/assets/models/dexterous-hand/meshes.glb"
+        data-motion="/project/assets/models/dexterous-hand/motion.json" data-view="0.3 -1 0.35" data-rest-time="8.9">
+  <div class="robot-viewer__stage" data-robot-viewer-canvas role="img" aria-label="Interactive 3D model of the dexterous hand playing a simulated finger motion in a loop">
+    <p class="robot-viewer__status" data-robot-viewer-status>Loading 3D model…</p>
+  </div>
+  <figcaption class="robot-viewer__caption">
+    <span>URDF exported from the CAD model to test the design with different gesture motions. Drag to rotate.</span>
+    <button type="button" class="robot-viewer__toggle" data-robot-viewer-toggle disabled>Pause</button>
+  </figcaption>
+</figure>
+<script src="/project/assets/js/robot-viewer.js" defer></script>
+</div>
+  
+  <div class="project-layout wrap">
+    <aside class="project-rail" aria-label="Project navigation">
+      <dl class="project-rail__facts">
+        <div><dt>Period</dt><dd>2026 – Present</dd></div>
+        <div><dt>Status</dt><dd>Work in progress</dd></div>
+      </dl>
+      
+<nav class="portfolio-focus" data-project-focus data-supported-fields="mechanical software" aria-label="Project field" hidden>
+  <span class="portfolio-focus__label">Project focus</span>
+  <div class="portfolio-focus__options">
+    <button type="button" data-field="all" aria-pressed="true">All fields</button>
+    
+      <button type="button" data-field="mechanical" aria-pressed="false">Mechanical</button>
+    
+      <button type="button" data-field="software" aria-pressed="false">Software</button>
+    
+      
+    
+  </div>
+  
+</nav>
+
+      <nav class="project-toc" data-project-toc aria-label="On this page" hidden>
+        <p class="project-toc__label">On this page</p>
+        <ul></ul>
+      </nav>
+    </aside>
+    <div class="project-content">
+      <h2 id="overview">Overview</h2>
+
+<p><em>Personal project · 2026 – Present</em></p>
+
+<p><strong>Work in progress.</strong></p>
+
+<p>I’m designing a dexterous hand in my own time, in Onshape, to be driven by Unitree J288 servo motors. So far there is a CAD assembly of the hand, a 3D-printed finger and a bench tool for the motors.</p>
+
+<h2 data-project-fields="mechanical" id="design-and-prototyping">Design And Prototyping</h2>
+
+<p>The CAD brings the fingers, thumb and palm together into one hand assembly, and I’ve printed a finger to check the design physically.</p>
+
+<p>Next is refining the full hand, fitting the actuators into the finger mechanisms, and getting to an assembled hand I can run motion tests on.</p>
+
+<h2 data-project-fields="software" id="actuator-control-software">Actuator Control Software</h2>
+
+<p>Before the motors go into the hand, I want to know how they behave, so I wrote a Python bench tool for the J288 servos.</p>
+
+<ul>
+  <li>A terminal dashboard sends position, speed and torque commands, changes gains, and shows live feedback, including temperature and faults.</li>
+  <li>Motion checks run sine sweeps and stepped position commands, then plot position or torque so I can see how the motor responds.</li>
+  <li>Several motors can share one serial connection, each with its own command and feedback state, and messages are CRC-checked. A simulation mode lets me work on the tool without hardware.</li>
+</ul>
+
+<p><a href="https://github.com/hychowah/unitree-j288">View the J288 control bench on GitHub</a>.</p>
+
+<h2 id="project-images">Project Images</h2>
+
+<div class="project-gallery project-gallery--2" data-gallery="">
+<figure class="project-gallery__item"><button type="button" class="project-gallery__button" data-lightbox="" data-src="/project/assets/images/projects/dexterous-hand/cad.webp" data-alt="Work-in-progress dexterous-hand CAD assembly displayed in the Onshape interface" data-title="Hand assembly in Onshape — design in progress" aria-label="Enlarge image: Hand assembly in Onshape — design in progress"><img src="/project/assets/images/projects/dexterous-hand/cad.webp" alt="Work-in-progress dexterous-hand CAD assembly displayed in the Onshape interface" loading="lazy" decoding="async" /></button><figcaption>Hand assembly in Onshape — design in progress</figcaption></figure>
+<figure class="project-gallery__item"><button type="button" class="project-gallery__button" data-lightbox="" data-src="/project/assets/images/projects/dexterous-hand/finger-prototype.webp" data-alt="Early 3D-printed robotic finger prototype on a workbench" data-title="Early 3D-printed finger prototype" aria-label="Enlarge image: Early 3D-printed finger prototype"><img src="/project/assets/images/projects/dexterous-hand/finger-prototype.webp" alt="Early 3D-printed robotic finger prototype on a workbench" loading="lazy" decoding="async" /></button><figcaption>Early 3D-printed finger prototype</figcaption></figure>
+</div>
+<p class="project-gallery__note">Onshape CAD design and an early 3D-printed finger prototype from this ongoing personal project.</p>
+
+    </div>
+  </div>
+  <div class="wrap">
+  <nav class="project-pager" aria-label="More projects">
+    <a class="project-pager__link" rel="prev" href="/project/projects/06-fyp-electric-vehicle/"><span class="eyebrow">← Previous</span><strong>Electric Vehicle Prototype</strong></a>
+  </nav>
+  </div>
+</article>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap site-footer__inner">
+    <span>© 2026 Eric Chow · Hong Kong</span>
+    <nav aria-label="Footer">
+      <a href="/project/">Home</a>
+      <a href="/project/projects/">Projects</a>
+      <a href="/project/about/">About</a>
+    </nav>
+  </div>
+</footer>
+<!-- Cloudflare Web Analytics -->
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "16fec3faef0f43e0a1f03424395c6c26"}'></script>
+<!-- End Cloudflare Web Analytics -->
+
+<div class="lightbox" data-lightbox-root role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+  <button type="button" class="lightbox__close" data-lightbox-close aria-label="Close image">Close ✕</button>
+  <div class="lightbox__stage"><img alt=""></div>
+  <div class="lightbox__cap"><span data-lightbox-caption></span><span class="lightbox__nav" data-lightbox-nav><button type="button" data-lightbox-prev aria-label="Previous image">← Prev</button><button type="button" data-lightbox-next aria-label="Next image">Next →</button></span></div>
+</div>
+
+</body>
+</html>
